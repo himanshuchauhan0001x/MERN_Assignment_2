@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Information</title>
+  <style>
+    body { font-family: Arial; background: #f0f8ff; margin: 0; padding: 20px; }
+    header, footer { background: #1e3a5f; color: white; text-align: center; padding: 10px; }
+    .box { background: white; border: 1px solid #ccc; padding: 15px; max-width: 500px; margin: 15px auto; }
+    img { width: 200px; border-radius: 6px; }
+    .price { color: #b22222; font-size: 18px; font-weight: bold; }
+    button { background: #1e3a5f; color: white; border: none; padding: 6px 12px; cursor: pointer; }
+    @media (max-width: 600px) { img { width: 150px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Product Information</h1>
+  </header>
+
+  <main class="box">
+    <img src="https://images.pexels.com/photos/159463/headphones-instagram-video-games-razer-159463.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800" alt="Headphones">
+    <h2>Wireless Headphones</h2>
+    <p>Good quality headphones for music and online classes.</p>
+    <p class="price">Price: ₹2499</p>
+    <p><b>Category:</b> Electronics - Audio</p>
+
+    <h3>Features</h3>
+    <ul>
+      <li>Bluetooth</li>
+      <li>Long battery life</li>
+      <li>Built-in microphone</li>
+    </ul>
+
+    <label for="qty">Quantity:</label>
+    <input type="number" id="qty" value="1" min="1">
+    <button onclick="calc()">Calculate Price</button>
+    <p id="result"></p>
+  </main>
+
+  <footer>
+    <p>Product Information Page</p>
+  </footer>
+
+  <script>
+    function calc() {
+      var q = document.getElementById("qty").value;
+      document.getElementById("result").innerHTML = "Total Price: ₹" + (2499 * q);
+    }
+  </script>
+</body>
+</html>
